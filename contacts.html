@@ -22,22 +22,52 @@
 
   <main>
     <h1>Контакты и запись</h1>
-    <p><strong>Адрес:</strong> г. Москва, ул. Спортивная, д. 15</p>
-    <p><strong>Телефон:</strong> +7 (999) 123-45-67</p>
-    <p><strong>Режим работы:</strong> Ежедневно с 07:00 до 23:00</p>
-    <br>
-    <h2>Записаться на тренировку</h2>
-    <form action="#" method="post">
-      <input type="text" name="name" placeholder="Ваше имя" required>
-      <input type="tel" name="phone" placeholder="Ваш телефон" required>
-      <select name="tariff">
-        <option value="trial">Бесплатная пробная тренировка</option>
-        <option value="day">Абонемент «Дневной»</option>
-        <option value="unlim">Абонемент «Безлимит»</option>
-        <option value="vip">Абонемент «Годовой VIP»</option>
-      </select>
-      <button type="submit" class="btn">Отправить заявку</button>
-    </form>
+
+    <!-- Плашки быстрой связи -->
+    <div class="contact-cards">
+      <div class="contact-badge">
+        <span class="badge-title">Адрес клуба</span>
+        <p>г. Москва, ул. Спортивная, д. 15</p>
+      </div>
+      <div class="contact-badge">
+        <span class="badge-title">Телефон и мессенджеры</span>
+        <p>+7 (999) 123-45-67 (Telegram / WhatsApp)</p>
+      </div>
+      <div class="contact-badge">
+        <span class="badge-title">Режим работы</span>
+        <p>Ежедневно с 07:00 до 23:00</p>
+      </div>
+    </div>
+
+    <!-- Две колонки: Форма слева + Карта справа -->
+    <div class="contacts-layout">
+      <div class="form-column">
+        <h2>Записаться на тренировку</h2>
+        <form action="#" method="post">
+          <input type="text" name="name" placeholder="Ваше имя" required>
+          <input type="tel" name="phone" placeholder="Ваш телефон" required>
+          <select name="tariff">
+            <option value="trial">Бесплатная пробная тренировка</option>
+            <option value="day">Абонемент «Дневной»</option>
+            <option value="unlim">Абонемент «Безлимит»</option>
+            <option value="vip">Абонемент «Годовой VIP»</option>
+          </select>
+          <button type="submit" class="btn">Отправить заявку</button>
+        </form>
+      </div>
+
+      <div class="map-column">
+        <h2>Мы на карте</h2>
+        <div class="map-container">
+         <iframe 
+  class="map-frame" 
+  src="https://openstreetmap.org">
+</iframe>
+
+
+        </div>
+      </div>
+    </div>
   </main>
 
   <footer>
