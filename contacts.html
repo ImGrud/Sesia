@@ -54,7 +54,8 @@
             type="text" 
             name="name" 
             placeholder="Ваше имя (например: Артём)" 
-            autocomplete="off"
+            pattern="Адам|Азамат|Айдар|Аким|Алан|Александр|Саша|Алексей|Лёша|Леша|Али|Алим|Альберт|Амир|Анатолий|Толя|Андрей|Антон|Арам|Аркадий|Арман|Арсен|Арсений|Арслан|Артём|Артем|Артур|Аслан|Ахмед|Бахтияр|Богдан|Борис|Боря|Булат|Вадим|Валентин|Валера|Валерий|Василий|Вася|Вениамин|Виктор|Витя|Виталий|Влад|Владимир|Вова|Владислав|Всеволод|Вячеслав|Слава|Геннадий|Гена|Георгий|Гоша|Герман|Глеб|Гордей|Григорий|Гриша|Давид|Дамир|Даниил|Данила|Данил|Даня|Данияр|Демид|Демьян|Денис|Дмитрий|Дима|Евгений|Женя|Егор|Елисей|Ефим|Захар|Ибрагим|Иван|Ваня|Игорь|Ильдар|Илья|Ильяс|Ислам|Исмаил|Камиль|Карен|Кирилл|Клим|Константин|Костя|Лев|Леонид|Лёня|Лука|Магомед|Макар|Максим|Макс|Марат|Марк|Марсель|Матвей|Мирон|Мирослав|Михаил|Миша|Мурад|Муслим|Назар|Наиль|Никита|Николай|Коля|Олег|Омар|Оскар|Павел|Паша|Пётр|Петр|Петя|Платон|Прохор|Равиль|Радик|Рамиль|Рафаэль|Рашид|Ренат|Ринат|Роберт|Родион|Роман|Рома|Ростислав|Руслан|Рустам|Савелий|Савва|Саид|Самир|Святослав|Семён|Семен|Сергей|Серёжа|Станислав|Стас|Степан|Стёпа|Султан|Тагир|Тарас|Тигран|Тимофей|Тима|Тимур|Тихон|Трофим|Умар|Фарид|Фёдор|Федор|Федя|Филипп|Хасан|Эдуард|Эдик|Эльдар|Эмиль|Эрик|Юрий|Юра|Яков|Ян|Ярослав|Аврора|Агата|Аделина|Адель|Азалия|Аида|Айгуль|Алина|Алиса|Алла|Алсу|Альбина|Амалия|Амина|Анастасия|Настя|Ангелина|Анжела|Анжелика|Анита|Анна|Аня|Антонина|Тоня|Арина|Ася|Белла|Валентина|Валя|Валерия|Лера|Варвара|Варя|Василиса|Вера|Вероника|Виктория|Вика|Виолетта|Влада|Владислава|Галина|Галя|Гузель|Дана|Дарина|Дарья|Даша|Диана|Диляра|Дина|Динара|Ева|Евгения|Екатерина|Катя|Елена|Лена|Елизавета|Лиза|Есения|Жанна|Зарина|Земфира|Зинаида|Зина|Злата|Зоя|Илона|Инга|Инесса|Инна|Ирина|Ира|Камила|Камилла|Карина|Каролина|Кира|Клавдия|Клара|Кристина|Ксения|Ксюша|Лада|Лариса|Лейла|Лиана|Лидия|Лида|Лилия|Лиля|Лина|Любовь|Люба|Людмила|Люда|Мадина|Майя|Малика|Маргарита|Рита|Марианна|Марина|Мария|Маша|Марта|Марьяна|Мила|Милана|Милена|Мира|Мирослава|Надежда|Надя|Наиля|Наталья|Наташа|Нелли|Ника|Нина|Нонна|Оксана|Олеся|Ольга|Оля|Полина|Раиса|Рая|Регина|Рената|Римма|Роза|Руслана|Сабина|Саида|Светлана|Света|Снежана|София|Софья|Соня|Стелла|Стефания|Таисия|Тася|Тамара|Тома|Татьяна|Таня|Ульяна|Фатима|Эвелина|Элеонора|Элина|Элла|Эльвира|Эльмира|Эмилия|Эмма|Юлиана|Юлия|Юля|Яна|Ярослава"
+            title="Введите существующее русское имя (например: Артём, Анна, Максим)"
             required>
 
           <div class="phone-mask-group">
@@ -107,9 +108,7 @@
       <div class="map-column">
         <h2>Мы на карте</h2>
         <div class="map-container">
-            <iframe class="map-frame" src="https://yandex.ru/map-widget/v1/?um=constructor%3A831f7277751a42cad87dbccf32642b81c22accef63d92abb956c6c3cbe1aaab0&amp;source=constructor" 
-                allowfullscreen>
-            </iframe>
+          <iframe class="map-frame" src="https://yandex.ru/map-widget/v1/?um=constructor%3A831f7277751a42cad87dbccf32642b81c22accef63d92abb956c6c3cbe1aaab0&amp;source=constructor" allowfullscreen></iframe>
         </div>
       </div>
     </div>
@@ -120,49 +119,42 @@
   </footer>
 
   <script>
+    // Мгновенный запрет цифр/латиницы в имени + автозаглавная первая буква
     const nameInput = document.querySelector('input[name="name"]');
-
-    function isRealName(str) {
-      const word = str.trim().toLowerCase();
-      if (word.length < 2 || word.length > 25) return false;
-      if (/(фыва|вапр|апро|прол|ролдж|йцук|цуке|укен|кенг|енгш|ячсм|чсми|смит|qwer|wert|asdf|sdfg|zxcv|xcvb|ыйцу|цйук)/i.test(word)) return false;
-      if (!/[аеёиоуыэюяaeiouy]/i.test(word) || !/[бвгджзйклмнпрстфхцчшщbcdfghjklmnpqrstvwxz]/i.test(word)) return false;
-      if (/[бвгджзйклмнпрстфхцчшщbcdfghjklmnpqrstvwxz]{4,}/i.test(word)) return false;
-      if (/[аеёиоуыэюяaeiouy]{3,}/i.test(word)) return false;
-      if (/(.)\1\1/i.test(word)) return false;
-      if (/^[ъьы]|[ъь]{2}|[ыъь][ъь]/i.test(word)) return false;
-      return true;
-    }
-
     nameInput.addEventListener('input', () => {
-      const cleaned = nameInput.value.replace(/[^А-Яа-яЁёA-Za-z\-]/g, '');
+      const cleaned = nameInput.value.replace(/[^А-Яа-яЁё]/g, '');
       nameInput.value = cleaned.length > 0 ? cleaned.charAt(0).toUpperCase() + cleaned.slice(1) : '';
-      
-      if (nameInput.value.length > 0 && !isRealName(nameInput.value)) {
-        nameInput.setCustomValidity('Введите настоящее имя без случайного набора букв');
-      } else {
-        nameInput.setCustomValidity('');
-      }
     });
 
-    const inputs = [
+    // Умный ввод телефона с начала и переходом между ячейками
+    const segs = [
       document.getElementById('p1'),
       document.getElementById('p2'),
       document.getElementById('p3'),
       document.getElementById('p4')
     ];
 
-    inputs.forEach((input, idx) => {
+    segs.forEach((input, idx) => {
+      input.addEventListener('focus', () => {
+        const isFull = segs.every(el => el.value.length === el.maxLength);
+        if (!isFull) {
+          const firstEmpty = segs.find(el => el.value.length < el.maxLength);
+          if (firstEmpty && firstEmpty !== input) {
+            firstEmpty.focus();
+          }
+        }
+      });
+
       input.addEventListener('input', () => {
         input.value = input.value.replace(/\D/g, '');
-        if (input.value.length === input.maxLength && idx < inputs.length - 1) {
-          inputs[idx + 1].focus();
+        if (input.value.length === input.maxLength && idx < segs.length - 1) {
+          segs[idx + 1].focus();
         }
       });
 
       input.addEventListener('keydown', (e) => {
         if (e.key === 'Backspace' && input.value.length === 0 && idx > 0) {
-          inputs[idx - 1].focus();
+          segs[idx - 1].focus();
         }
       });
     });

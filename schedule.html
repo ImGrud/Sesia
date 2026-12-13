@@ -21,47 +21,148 @@
   </header>
 
   <main>
-    <h1>Расписание групповых занятий</h1>
-    <div class="table-wrapper">
-      <table>
-        <thead>
-          <tr>
-            <th>Время</th>
-            <th>Понедельник</th>
-            <th>Среда</th>
-            <th>Пятница</th>
-            <th>Суббота</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>10:00</td>
-            <td>Хатха-йога (Зал 1)</td>
-            <td>Пилатес (Зал 1)</td>
-            <td>Стретчинг (Зал 1)</td>
-            <td>Здоровая спина (Зал 1)</td>
-          </tr>
-          <tr>
-            <td>18:00</td>
-            <td>Кроссфит (Зал 2)</td>
-            <td>Силовой тренинг (Зал 2)</td>
-            <td>Кроссфит (Зал 2)</td>
-            <td>Функционал (Зал 2)</td>
-          </tr>
-          <tr>
-            <td>19:30</td>
-            <td>Аквааэробика (Бассейн)</td>
-            <td>Бокс (Ринг)</td>
-            <td>Зумба (Зал 1)</td>
-            <td>Свободное плавание</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </main>
+    <section>
+      <h1>Расписание групповых занятий</h1>
+      <div class="table-wrapper">
+        <table class="pool-grid-table">
+          <thead>
+            <tr>
+              <th>Понедельник</th>
+              <th>Вторник</th>
+              <th>Среда</th>
+              <th>Четверг</th>
+              <th>Пятница</th>
+              <th>Суббота</th>
+              <th>Воскресенье</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="slot slot-cyan"><span class="slot-time">08:30–09:25</span><strong>Хатха-йога</strong><span>Зал 1 • Все уровни</span><span class="slot-status">Набор открыт</span></td>
+              <td></td>
+              <td class="slot slot-cyan"><span class="slot-time">08:30–09:25</span><strong>Пилатес</strong><span>Зал 1 • Все уровни</span></td>
+              <td></td>
+              <td class="slot slot-cyan"><span class="slot-time">08:30–09:25</span><strong>Утренняя йога</strong><span>Зал 1 • Все уровни</span></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td class="slot slot-pink"><span class="slot-time">10:30–11:25</span><strong>Здоровая спина</strong><span>Зал 1 • Мягкий фитнес</span></td>
+              <td></td>
+              <td class="slot slot-pink"><span class="slot-time">10:30–11:25</span><strong>Стретчинг + МФР</strong><span>Зал 1 • Гибкость</span></td>
+              <td></td>
+              <td class="slot slot-purple"><span class="slot-time">11:30–12:30</span><strong>Кроссфит-марафон</strong><span>Зал 2 • Интенсив</span><span class="slot-status">Набор открыт</span></td>
+              <td class="slot slot-cyan"><span class="slot-time">12:00–13:00</span><strong>Йога-релакс</strong><span>Зал 1 • Восстановление</span></td>
+            </tr>
+            <tr>
+              <td class="slot slot-amber"><span class="slot-time">14:00–14:50</span><strong>Сайкл-драйв</strong><span>Студия • Кардио</span><span class="slot-note">по номерам байков</span></td>
+              <td></td>
+              <td class="slot slot-amber"><span class="slot-time">14:00–14:50</span><strong>Сайкл-драйв</strong><span>Студия • Кардио</span><span class="slot-note">по номерам байков</span></td>
+              <td class="slot slot-blue"><span class="slot-time">14:30–15:25</span><strong>TRX-петли</strong><span>Зал 2 • Функционал</span></td>
+              <td class="slot slot-amber"><span class="slot-time">14:00–14:50</span><strong>Сайкл-драйв</strong><span>Студия • Кардио</span><span class="slot-note">по номерам байков</span></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr class="pool-notice-row">
+              <td colspan="7">
+                <strong>Внимание! Количество мест в мини-группах и на сайкл-тренировках ограничено (до 12 человек)!</strong>
+                <span>Пустые ячейки — залы групповых программ и ринг свободны для самостоятельной растяжки и отработки техники.</span>
+              </td>
+            </tr>
+            <tr>
+              <td class="slot slot-yellow"><span class="slot-time">17:30–18:30</span><strong>Бокс: база</strong><span>Ринг • Начинающие</span><span class="slot-status">Набор открыт</span></td>
+              <td class="slot slot-yellow"><span class="slot-time">17:30–18:30</span><strong>Кикбоксинг</strong><span>Ринг • Все уровни</span></td>
+              <td class="slot slot-yellow"><span class="slot-time">17:30–18:30</span><strong>Бокс: спарринги</strong><span>Ринг • Продвинутые</span></td>
+              <td class="slot slot-yellow"><span class="slot-time">17:30–18:30</span><strong>ММА и грепплинг</strong><span>Ринг • Взрослые</span><span class="slot-status">Набор открыт</span></td>
+              <td class="slot slot-yellow"><span class="slot-time">17:30–18:30</span><strong>Тайский бокс</strong><span>Ринг • Все уровни</span></td>
+              <td class="slot slot-yellow"><span class="slot-time">16:00–17:30</span><strong>Открытый ринг</strong><span>Ринг • Свободный вход</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td class="slot slot-purple"><span class="slot-time">19:00–19:55</span><strong>Кроссфит WOD</strong><span>Зал 2 • Сила + Выносливость</span></td>
+              <td class="slot slot-blue"><span class="slot-time">19:00–19:55</span><strong>Силовой тренинг</strong><span>Зал 2 • Full Body</span></td>
+              <td class="slot slot-purple"><span class="slot-time">19:00–19:55</span><strong>Кроссфит WOD</strong><span>Зал 2 • Сила + Выносливость</span></td>
+              <td class="slot slot-blue"><span class="slot-time">19:00–19:55</span><strong>Upper Body + Пресс</strong><span>Зал 2 • Силовая</span></td>
+              <td class="slot slot-blue"><span class="slot-time">19:00–19:55</span><strong>Функционал</strong><span>Зал 2 • Все уровни</span></td>
+              <td class="slot slot-pink"><span class="slot-time">18:00–19:00</span><strong>Зумба-вечеринка</strong><span>Зал 1 • Танцевальный</span><span class="slot-status">Набор открыт</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td class="slot slot-cyan"><span class="slot-time">20:30–21:25</span><strong>Вечерний стретчинг</strong><span>Зал 1 • Растяжка</span></td>
+              <td></td>
+              <td class="slot slot-cyan"><span class="slot-time">20:30–21:25</span><strong>Пилатес + Дыхание</strong><span>Зал 1 • Релакс</span></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
 
-  <footer>
-    <p>&copy; 2026 Фитнес-клуб IRON PULSE. Все права защищены.</p>
-  </footer>
-</body>
-</html>
+    <section class="pool-schedule-section">
+      <h2>Бассейн — расписание занятий</h2>
+      <div class="table-wrapper">
+        <table class="pool-grid-table">
+          <thead>
+            <tr>
+              <th>Понедельник</th>
+              <th>Вторник</th>
+              <th>Среда</th>
+              <th>Четверг</th>
+              <th>Пятница</th>
+              <th>Суббота</th>
+              <th>Воскресенье</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td></td>
+              <td class="slot slot-blue"><span class="slot-time">10:00–10:45</span><strong>Спортивное плавание</strong><span>продолжающие (7–14 лет)</span><span class="slot-status">Набор открыт</span></td>
+              <td></td>
+              <td class="slot slot-blue"><span class="slot-time">10:00–10:45</span><strong>Спортивное плавание</strong><span>продолжающие (7–14 лет)</span><span class="slot-status">Набор открыт</span></td>
+              <td class="slot slot-pink"><span class="slot-time">10:05–10:55</span><strong>Аква-микс</strong><span>групповой фитнес</span></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td class="slot slot-pink"><span class="slot-time">11:05–11:55</span><strong>Аква-микс</strong><span>групповой фитнес</span></td>
+              <td></td>
+              <td class="slot slot-pink"><span class="slot-time">11:05–11:55</span><strong>Аква-микс</strong><span>групповой фитнес</span></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td></td>
+              <td class="slot slot-amber"><span class="slot-time">12:00–14:00</span><strong>Группа 2</strong><span>Активное долголетие</span><span class="slot-note">строго в свою группу</span></td>
+              <td></td>
+              <td class="slot slot-amber"><span class="slot-time">12:00–14:00</span><strong>Группа 2</strong><span>Активное долголетие</span><span class="slot-note">строго в свою группу</span></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td class="slot slot-yellow"><span class="slot-time">13:00–15:00</span><strong>Группа 1</strong><span>Активное долголетие</span><span class="slot-note">строго в свою группу</span></td>
+              <td></td>
+              <td class="slot slot-yellow"><span class="slot-time">13:00–15:00</span><strong>Группа 1</strong><span>Активное долголетие</span><span class="slot-note">строго в свою группу</span></td>
+              <td></td>
+              <td></td>
+              <td></td>
+            </tr>
+            <tr class="pool-notice-row">
+              <td colspan="7">
+                <strong>Уважаемые клиенты! Предварительная запись на занятия обязательна!</strong>
+                <span>Персональные тренировки могут проводиться в любое время (выделяется дорожка). Пустые ячейки — зона полностью свободна для плавания.</span>
+              </td>
+            </tr>
+            <tr>
+              <td></td>
+              <td class="slot slot-blue"><span class="slot-time">16:00–16:40</span><strong>Спортивное плавание</strong><span>начинающие (7–14 лет)</span><span class="slot-status">Набор открыт</span></td>
+              <td></td>
+              <td class="slot slot-blue"><span class="slot-time">16:00–16:40</span><strong>Спортивное плавание</strong><span>начинающие (7–14 лет)</span><span class="slot-status">Набор открыт</span></td>
+              <td></td>
