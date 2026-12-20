@@ -49,7 +49,17 @@
         <span id="family" class="tariff-anchor"></span>
         <span id="vip" class="tariff-anchor"></span>
 
-        <form action="pages/thanks.html" method="get">
+        <!-- Уведомление об отправке заявки (появляется без перезагрузки страницы) -->
+        <div id="sent" class="success-banner">
+          <span class="success-icon">✦</span>
+          <div>
+            <strong>Заявка отправлена!</strong>
+            <p>Наш менеджер свяжется с вами в течение 15 минут.</p>
+          </div>
+          <a href="contacts.html" class="close-banner" title="Закрыть">✕</a>
+        </div>
+
+        <form action="#sent" method="get">
           <input type="text" name="name" placeholder="Ваше имя" required>
           <input type="tel" name="phone" placeholder="Ваш телефон" required>
 
@@ -84,14 +94,14 @@
             </div>
           </div>
 
-          <a href= "thanks.html"  class="btn">Отправить заявку</a>
+          <button type="submit" class="btn">Отправить заявку</button>
         </form>
       </div>
 
       <div class="map-column">
         <h2>Мы на карте</h2>
         <div class="map-container">
-          <iframe class="map-frame" src="https://yandex.ru/map-widget/v1/?um=constructor%3A831f7277751a42cad87dbccf32642b81c22accef63d92abb956c6c3cbe1aaab0&amp;source=constructor" allowfullscreen></iframe>
+          <iframe class="map-frame" src="https://yandex.ru" allowfullscreen></iframe>
         </div>
       </div>
     </div>
