@@ -26,7 +26,7 @@
     <div class="contact-cards">
       <div class="contact-badge">
         <span class="badge-title">Адрес клуба</span>
-        <p>г. Москва, ул. Спортивная, д. 15</p>
+        <p>г. Москва, г.о. Щербинка, ул. Спортивная, д. 15</p>
       </div>
       <div class="contact-badge">
         <span class="badge-title">Телефон и мессенджеры</span>
@@ -42,6 +42,7 @@
       <div class="form-column">
         <h2>Записаться на тренировку</h2>
 
+        <!-- Невидимые якоря для автоподстановки тарифа через CSS :target -->
         <span id="single" class="tariff-anchor"></span>
         <span id="student" class="tariff-anchor"></span>
         <span id="day" class="tariff-anchor"></span>
@@ -49,7 +50,7 @@
         <span id="family" class="tariff-anchor"></span>
         <span id="vip" class="tariff-anchor"></span>
 
-        <!-- Уведомление об отправке заявки (появляется без перезагрузки страницы) -->
+        <!-- Баннер подтверждения: появляется по якорю #sent без перезагрузки страницы -->
         <div id="sent" class="success-banner">
           <span class="success-icon">✦</span>
           <div>
@@ -59,10 +60,12 @@
           <a href="contacts.html" class="close-banner" title="Закрыть">✕</a>
         </div>
 
+        <!-- Отправка формы на якорь #sent -->
         <form action="#sent" method="get">
           <input type="text" name="name" placeholder="Ваше имя" required>
           <input type="tel" name="phone" placeholder="Ваш телефон" required>
 
+          <!-- Выпадающий список тарифов на чистом CSS -->
           <div class="custom-select" tabindex="0">
             <input type="radio" name="tariff" id="opt-trial" value="trial" checked>
             <input type="radio" name="tariff" id="opt-single" value="single">
@@ -98,10 +101,12 @@
         </form>
       </div>
 
-                      <div class="map-container">
+      <div class="map-column">
+        <h2>Мы на карте</h2>
+                <div class="map-container">
           <iframe class="map-frame" src="https://yandex.ru/map-widget/v1/?um=constructor%3A831f7277751a42cad87dbccf32642b81c22accef63d92abb956c6c3cbe1aaab0&amp;source=constructor" allowfullscreen></iframe>
         </div>
-        
+
       </div>
     </div>
   </main>
@@ -124,7 +129,7 @@
       </div>
       <div class="footer-col">
         <h4>Контакты</h4>
-        <p>г. Москва, ул. Спортивная, д. 15</p>
+        <p>г. Москва, г.о. Щербинка, ул. Спортивная, д. 15</p>
         <p>+7 (999) 123-45-67</p>
         <p>Пн–Вс: 07:00 – 23:00</p>
       </div>

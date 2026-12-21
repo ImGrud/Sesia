@@ -21,8 +21,10 @@
   </header>
 
   <main>
+    <!-- ПЕРВАЯ ТАБЛИЦА: Расписание групповых программ -->
     <section>
       <h1>Расписание групповых занятий</h1>
+      <!-- Обёртка table-wrapper добавляет горизонтальную прокрутку на узких телефонах -->
       <div class="table-wrapper">
         <table class="pool-grid-table">
           <thead>
@@ -39,6 +41,7 @@
           <tbody>
             <tr>
               <td class="slot slot-cyan"><span class="slot-time">08:30–09:25</span><strong>Хатха-йога</strong><span>Зал 1 • Все уровни</span><span class="slot-status">Набор открыт</span></td>
+              <!-- Пустая ячейка: зал свободен -->
               <td></td>
               <td class="slot slot-cyan"><span class="slot-time">08:30–09:25</span><strong>Пилатес</strong><span>Зал 1 • Все уровни</span></td>
               <td></td>
@@ -64,6 +67,7 @@
               <td></td>
               <td></td>
             </tr>
+            <!-- Объединение всех 7 колонок через colspan="7" для информационной плашки -->
             <tr class="pool-notice-row">
               <td colspan="7">
                 <strong>Внимание! Количество мест в мини-группах и на сайкл-тренировках ограничено (до 12 человек)!</strong>
@@ -102,6 +106,7 @@
       </div>
     </section>
 
+    <!-- ВТОРАЯ ТАБЛИЦА: Отдельное расписание 25-метрового бассейна -->
     <section class="pool-schedule-section">
       <h2>Бассейн — расписание занятий</h2>
       <div class="table-wrapper">
@@ -161,8 +166,4 @@
               </td>
             </tr>
             <tr>
-              <td></td>
-              <td class="slot slot-blue"><span class="slot-time">16:00–16:40</span><strong>Спортивное плавание</strong><span>начинающие (7–14 лет)</span><span class="slot-status">Набор открыт</span></td>
-              <td></td>
-              <td class="slot slot-blue"><span class="slot-time">16:00–16:40</span><strong>Спортивное плавание</strong><span>начинающие (7–14 лет)</span><span class="slot-status">Набор открыт</span></td>
               <td></td>
